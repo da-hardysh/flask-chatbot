@@ -12,7 +12,7 @@ OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
 print("API KEY:", OPENROUTER_API_KEY)
 
 
-# Завантажуємо базу FAQ з JSON
+
 with open("faq.json", "r", encoding="utf-8") as f:
     faq = json.load(f)
 
@@ -70,3 +70,4 @@ def get_openrouter_response(prompt):
 
 if __name__ == "__main__":
     app.run(debug=True)
+
